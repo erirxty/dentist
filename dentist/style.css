@@ -490,10 +490,6 @@ html {
   color: var(--main-color);
 }
 
-.schedule-table td {
-  font-weight: bold;
-}
-
 /* お知らせリストのスタイル */
 .news-list {
   flex-grow: 1;
